@@ -1,6 +1,8 @@
 # 120 MW OSB Elektrik Dağıtım Sistemi Tasarımı
 
-Bu çalışma, **temsili bir organize sanayi bölgesinin** 120 MW kurulu güce göre elektrik dağıtım altyapısının tasarlanmasını ve analiz edilmesini kapsar. OG/AG dağıtım sistemi, yük akışı ve kısa devre çalışmaları ile proje çizimleri bir bütün olarak ele alınmıştır. Proje standartlara uygun olarak tasarlanmıştır ve bitirme projesi olarak Yıldız Teknik Üniversitesi jürilerine sunulmuştur.
+Bu çalışma, **temsili bir organize sanayi bölgesinin** 120 MW kurulu güce göre elektrik dağıtım altyapısının tasarlanmasını ve analiz edilmesini kapsar. OG/AG dağıtım sistemi, yük akışı ve kısa devre çalışmaları ile proje çizimleri bir bütün olarak ele alınmıştır. Proje standartlara uygun bir şekilde tasarlanmıştır ve bitirme projesi olarak Yıldız Teknik Üniversitesi jürilerine sunulmuştur.
+
+<img width="650" height="772" alt="image" src="https://github.com/user-attachments/assets/ff39110a-0e5f-4483-bace-8306113e51f0" />
 
 ## Proje kapsamı
 
