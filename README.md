@@ -23,6 +23,12 @@ ETAP modelinde sistemin yük akışı ve kısa devre davranışı incelenerek da
 - AutoCAD
 - Microsoft Excel
 
+## Proje raporu
+
+Projenin tasarım kapsamını ve mühendislik çalışmalarını içeren rapora buradan ulaşabilirsiniz:
+
+- [Organize Sanayi Bölgesi Elektrik Tesisleri Proje Raporu (PDF)](07_Project%20Report/Organize_Sanayi_Bolgesi_Elektrik_Tesisleri_Proje_Raporu.pdf)
+
 ## Depo yapısı
 
 | Klasör / dosya | İçerik |
@@ -33,7 +39,7 @@ ETAP modelinde sistemin yük akışı ve kısa devre davranışı incelenerek da
 | `04_TS Layout Plan/` | DM saha yerleşim planı |
 | `05_Scada OSOS/` | SCADA ve sayaç okuma altyapısı çizimi |
 | `06_Compensation/` | Kompanzasyon panosu proje dosyaları |
-| `19012121_ORGANİZE SANAYİ BÖLGESİ ORTA GERİLİM ELEKTRİK TESİSİ TASARIMI (1).pdf` | Proje raporu |
+| `07_Project Report/` | Proje raporu |
 | `Alihan Ergün Bitirme.pptx` | Bitirme projesi sunumu |
 
 ## Not
