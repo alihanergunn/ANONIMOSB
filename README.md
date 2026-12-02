@@ -4,10 +4,10 @@ Bu çalışma, içerisinde 69 fabrikanın, 3 kojenerasyon tesisinin ve 1 rüzgar
 
 <img width="650" height="772" alt="image" src="https://github.com/user-attachments/assets/ff39110a-0e5f-4483-bace-8306113e51f0" />
 
-## Proje Tezi
+## Proje Raporu
 
-- [19012121_ORGANİZE SANAYİ BÖLGESİ ORTA GERİLİM ELEKTRİK TESİSİ TASARIMI (1).pdf]
-  
+- [Organize Sanayi Bölgesi Elektrik Tesisleri Proje Raporu (PDF)](07_Project%20Report/Organize_Sanayi_Bolgesi_Elektrik_Tesisleri_Proje_Raporu.pdf)
+
 ## Proje kapsamı
 
 - ETAP üzerinden yük akışı , kısa devre analizleri ve sonuçlara uygun ekipman boyutlandırması
@@ -29,12 +29,6 @@ ETAP modelinde sistemin yük akışı ve kısa devre davranışı, ring şebeken
 - ETAP
 - AutoCAD
 - Microsoft Excel
-
-## Proje raporu
-
-Projenin tasarım kapsamını ve mühendislik çalışmalarını içeren rapora buradan ulaşabilirsiniz:
-
-- [Organize Sanayi Bölgesi Elektrik Tesisleri Proje Raporu (PDF)](07_Project%20Report/Organize_Sanayi_Bolgesi_Elektrik_Tesisleri_Proje_Raporu.pdf)
 
 ## Depo yapısı
 
