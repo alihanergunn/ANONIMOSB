@@ -8,7 +8,7 @@ Bu çalışma, içerisinde 69 fabrikanın, 3 kojenerasyon tesisinin ve 1 rüzgar
 
 - [Organize Sanayi Bölgesi Elektrik Tesisleri Proje Raporu (PDF)](07_Project%20Report/Organize_Sanayi_Bolgesi_Elektrik_Tesisleri_Proje_Raporu.pdf)
 
-## Proje kapsamı
+## Proje Kapsamı
 
 - ETAP üzerinden yük akışı , kısa devre analizleri ve sonuçlara uygun ekipman boyutlandırması
 - Şebeke dağıtım sisteminin belirlenmesi (Açık Ring)
@@ -20,17 +20,17 @@ Bu çalışma, içerisinde 69 fabrikanın, 3 kojenerasyon tesisinin ve 1 rüzgar
 - Gerilim düşümü değerlendirmeleri ve saha aydınlatma tasarımı
 - İlgili OG/AG standartları ve yönetmeliklerin tasarım sürecinde incelenmesi
 
-## Analiz yaklaşımı
+## Analiz Yaklaşımı
 
 ETAP modelinde sistemin yük akışı ve kısa devre davranışı, ring şebekenin yapısına uygun olarak potansiyel durumlar için analiz edilerek dağıtım sistemi tasarımına girdi sağlandı. Analiz çıktıları; tek hat şemaları, dağıtım planları, saha yerleşimi, koruma/şalt ekipmanı ve kablo seçimi gibi tasarım çalışmalarını desteklemek için kullanıldı. Çalışma dosyaları, hesap ve proje çıktılarının örneklerini içerir.
 
-## Kullanılan araçlar
+## Kullanılan Araçlar
 
 - ETAP
 - AutoCAD
 - Microsoft Excel
 
-## Depo yapısı
+## Depo Yapısı
 
 | Klasör / dosya | İçerik |
 |---|---|
