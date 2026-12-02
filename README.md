@@ -6,8 +6,8 @@ Bu çalışma, içerisinde 69 fabrikanın, 3 kojenerasyon tesisinin ve 1 rüzgar
 
 ## Proje Tezi
 
-19012121_ORGANİZE SANAYİ BÖLGESİ ORTA GERİLİM ELEKTRİK TESİSİ TASARIMI (1).pdf
-
+- [19012121_ORGANİZE SANAYİ BÖLGESİ ORTA GERİLİM ELEKTRİK TESİSİ TASARIMI (1).pdf]
+  
 ## Proje kapsamı
 
 - ETAP üzerinden yük akışı , kısa devre analizleri ve sonuçlara uygun ekipman boyutlandırması
